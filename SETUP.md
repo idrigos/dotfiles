@@ -69,3 +69,41 @@ Not part of a working setup; install when the machine is also for chat and games
 | Telegram | `brew install --cask telegram` | `winget install Telegram.TelegramDesktop` |
 | Steam | `brew install --cask steam` | `winget install Valve.Steam` |
 | Battle.net | `brew install --cask battle-net` | `winget install Blizzard.BattleNet` |
+
+## World of Warcraft (Windows)
+
+Addons for the WoW Forever client (`C:\Program Files (x86)\World of Warcraft\_forever_\Interface\AddOns`),
+installed with WowUp-CF (`winget install WowUp.CF`). Sub-modules in brackets come with the addon.
+
+- All The Things
+- Auctionator
+- Bagnon (BagBrother, Bagnon Bank, Bagnon Config, Bagnon Guild Bank)
+- Better Fishing
+- Class Codex
+- DungeonJournal (folder `ForeverDungeonJournal`)
+- EllesmereUI, core plus modules: Action Bars, AuraBuff Reminders, Bags, Blizzard Skins+, Chat, Cooldown
+  Manager, Damage Meters, DataBars, Forever Essentials, Friends, Group Finder, Locales, Minimap, Mythic+
+  Tools, Nameplates, Options, Quality of Life, Quest Tracker, Quickdraw, Raid & Party Frames, Resource
+  Bars, Unit Frames
+- ExplorersMap
+- Gargul (Gargul Item Data)
+- ItemActions: own addon, built from `C:\Users\marti\repos\ItemActions`, not on any addon site
+- Masque
+- Murgle
+- OpenMap
+- Pawn
+- Questie (QuestieDB, QuestieTrace)
+- RatingBuster (needs StatLogic)
+- RCLootCouncil
+- Spoken (Bosses, Places, Quests, Readables, Contributions, Spoken: English) plus the audio packs: Bosses,
+  Places, Quests All, Quests Alliance, Quests Horde, Quests Shared, Gossip, Readables. The audio packs are
+  about 3.5 GB together.
+- TellMeWhen (TellMeWhen Options)
+- Total RP 3 (Total RP 3: Data)
+- Warchive (Warchive Data, Warchive Sync)
+- What Can I Train
+
+Left out on purpose: AtlasLoot Forever, Scrap.
+
+Settings live in `_forever_\WTF` (and `_retail_\WTF`). A zip of those folders is kept in the MEGA folder
+(`WoW-WTF-backup-<date>.zip`); restoring WTF after installing the addons brings every setting back.
