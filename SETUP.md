@@ -12,7 +12,10 @@ each tool lives in this repo; the per-tool READMEs say where to point the stub f
 | linecast | terminal weather/moon/sky/tides/radar; see [`raycast/README.md`](raycast/README.md) | `pipx install linecast` | `uv tool install linecast` |
 | yazi | terminal file manager | `brew install yazi` | `winget install sxyazi.yazi` |
 | MEGA | cloud storage going forward: desktop sync client + `mega-*` CLI | `brew install --cask megasync megacmd-app` | `winget install Mega.MEGASync`; MEGAcmd is not in winget, download `MEGAcmdSetup64.exe` from mega.nz |
-| Neovim | editor; config in [`nvim/`](nvim) | `brew install neovim` | `winget install Neovim.Neovim` |
+| Neovim + LazyVim | editor; [`nvim/`](nvim) is a LazyVim config, lazy.nvim bootstraps itself on first launch | `brew install neovim` | `winget install Neovim.Neovim` |
+| lazygit | git TUI (also LazyVim's `<leader>gg`) | `brew install lazygit` | `winget install JesseDuffield.lazygit` |
+| Dia | daily browser (The Browser Company) | `brew install --cask thebrowsercompany-dia` | not in winget; download from diabrowser.com |
+| Spotify | | `brew install --cask spotify` | `winget install Spotify.Spotify` |
 | Git, gh, ripgrep, fd, jq | dev basics | `brew install git gh ripgrep fd jq` | `winget install Git.Git GitHub.cli BurntSushi.ripgrep.MSVC sharkdp.fd jqlang.jq` |
 | Node LTS, pnpm, Python 3.13, uv, Rust | runtimes | `brew install node pnpm python@3.13 uv rustup` | `winget install OpenJS.NodeJS.LTS pnpm.pnpm Python.Python.3.13 astral-sh.uv Rustlang.Rustup` |
 
@@ -45,7 +48,7 @@ sign in to MEGA. Each tool's README has the exact steps.
 | MSI Afterburner + RTSS | GPU power/clock limits, OSD, frame cap | `winget install Guru3D.Afterburner Guru3D.RTSS` |
 | OCCT | stress tests | `winget install OCBase.OCCT.Personal` |
 | WinDbg | reading LiveKernelReports / WER dumps | `winget install Microsoft.WinDbg` |
-| Chrome | only for the Claude in Chrome extension; daily browser is Arc | `winget install Google.Chrome TheBrowserCompany.Arc`; Startup shortcut launches Chrome minimized |
+| Chrome | only for the Claude in Chrome extension | `winget install Google.Chrome`; Startup shortcut launches Chrome minimized |
 
 ### Windows notes
 
@@ -55,3 +58,14 @@ sign in to MEGA. Each tool's README has the exact steps.
 - Enable long paths: `Set-ItemProperty HKLM:\SYSTEM\CurrentControlSet\Control\FileSystem LongPathsEnabled 1`
   (admin).
 - Not installed by choice: Docker, WSL, VS Code.
+
+## Personal, as needed
+
+Not part of a working setup; install when the machine is also for chat and games.
+
+| App | macOS | Windows |
+|-----|-------|---------|
+| Discord | `brew install --cask discord` | `winget install Discord.Discord` |
+| Telegram | `brew install --cask telegram` | `winget install Telegram.TelegramDesktop` |
+| Steam | `brew install --cask steam` | `winget install Valve.Steam` |
+| Battle.net | `brew install --cask battle-net` | `winget install Blizzard.BattleNet` |
